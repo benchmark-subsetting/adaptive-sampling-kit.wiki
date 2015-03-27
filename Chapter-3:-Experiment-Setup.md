@@ -8,7 +8,7 @@ ASK Configuration
 
 ASK’s flexibility and extensibility come from its modular architecture. When running an experiment, ASK follows the pipeline below,
 
-![image](figures/ASK-modules-pipeline.png)
+![image](https://github.com/benchmark-subsetting/adaptive-sampling-kit/blob/master/doc/figures/ASK-modules-pipeline.png)
 
 First, the **Bootstrap** module selects a set of initial points to measure. The initial selection is passed to the **Source** module which runs an experiment for each point and returns the measured response. A **Model** module fits the first set of measures to a surrogate model, producing a first prediction of the response on the full design space. Since the prediction is still very rough, the **Sampler** modules chooses additional points to measure that will improve the model accuracy. The sampler selected points are measured with the **Source** module and fitted again in the model. The **Control** module is in charge of stopping the process after a fixed number of iteration or when a quality threshold is reached. Finally, the **Reporter** module produces informative statistics for the user during the experiment.
 
@@ -265,11 +265,11 @@ Setting Up an Experiment
 
 This section explains systematically how to setup an ASK experiment using the 2D synthetic design space that was used in :
 
-\[f(x_1,x_2) = \frac{x_1}{100}.e^{-(\frac{x_1}{100})^2-(\frac{x_2}{100})^2} \textrm{ on } [-200:600] \times [-200:600]\]
+$$\[f(x_1,x_2) = \frac{x_1}{100}.e^{-(\frac{x_1}{100})^2-(\frac{x_2}{100})^2} \textrm{ on } [-200:600] \times [-200:600]\]$$
 
 The design space is inspired by an example from the article, *tgp: An R package for Bayesian nonstationary, semiparametric nonlinear regression and design by treed gaussian process models*, R.B. Gramacy, Journal of Statistical Software 2007. The design space has two factors x1 and x2 and the response plotted below.
 
-![image](figures/ASK-gauss2D-ideal.png)
+![image](https://github.com/benchmark-subsetting/adaptive-sampling-kit/blob/master/doc/figures/ASK-gauss2D-ideal.png)
 
 The configuration and set-up described below is available in the directory `ask/examples/gauss2D`.
 
@@ -467,7 +467,7 @@ A trace of all the modules messages is logged in the log file, `default.log`.
 
 Once the experiment is finished you can visualize the evolution of the model by displaying the files `output/plot0000?.png`. The `?` should be substituted by an iteration number. Bootstrap iteration is number 0. The first level plot shows the error across x1 and x2. The second level plot shows the model prediction across x1 and x2. The circles mark the sampled positions. The red circles mark the positions sampled in the current iteration, for instance red circles in `output/plot00009.png` show the points sampled in the last iteration.
 
-![image](figures/ASK-gauss-levelplot.png)
+![image](https://github.com/benchmark-subsetting/adaptive-sampling-kit/blob/master/doc/figures/ASK-gauss-levelplot.png)
 
 The time series file contains the following values:
 
@@ -493,7 +493,7 @@ ASK includes a utility to plot the error time series:
 $ <ask directory path>/utils/compare-time-series plot.png timeseries.out
 ```
 
-![image](figures/ASK-gauss-timeseries.png)
+![image](https://github.com/benchmark-subsetting/adaptive-sampling-kit/blob/master/doc/figures/ASK-gauss-timeseries.png)
 
 The script is also useful to compare the accuracy of different configurations. Suppose different values are tried for the number of trees of the GBM model. For each configuration, experiments are rerun producing a new time series output `timeseries1.out, timeseries2.out, ...`
 
