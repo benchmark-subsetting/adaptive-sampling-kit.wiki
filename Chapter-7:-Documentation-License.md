@@ -1,11 +1,11 @@
-= Adaptive Sampling Kit v1.0.1 Documentation =
+Adaptive Sampling Kit v1.0.1 Documentation
+==========================================
 
 Adaptive Sampling Kit (ASK) is a toolkit for sampling big experimental spaces. It features multiple active learning algorithms to prioritize the exploration of the interesting parts of the experimental space.
 
 Copyright ©2011-2012 Université de Versailles St-Quentin-en-Yvelines and contributors
 
 Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.3 or any later version published by the Free Software Foundation; with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license is included in the section entitled "GNU Free Documentation License".
-
 
 The Adaptive Sampling Kit (ASK) is released under the GNU General Public License, version 2. Please refer to the file LICENSE that accompanies your copy of ASK.
 
