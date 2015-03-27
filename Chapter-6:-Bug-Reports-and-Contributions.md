@@ -1,5 +1,5 @@
-Support
-=======
+Bug Reports and Contributions
+=============================
 
 Issues and Features
 -------------------
