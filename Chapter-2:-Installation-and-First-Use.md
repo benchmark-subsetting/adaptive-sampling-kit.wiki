@@ -81,7 +81,7 @@ The ASK directory contains the following subdirectories:
 
 -   `tests/`, contains the [test regression suite](../Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite)
 
--   `bootstrap/`, contains the standard [Bootstrap modules](../Chapter-4:-Standard-Modules#Bootstrap\_Modules)
+-   `bootstrap/`, contains the standard [Bootstrap modules](../Chapter-4:-Standard-Modules#bootstrap-modules)
 
 -   `control/`, contains the standard [Control modules](../Chapter-4:-Standard-Modules#control-modules)
 
