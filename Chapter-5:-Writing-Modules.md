@@ -136,7 +136,7 @@ A Reporter module produces detailed statistics about the sampling.
 Writing Custom Modules
 ----------------------
 
-Custom modules may be written in any chosen language as long as they adhere to the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces]. As an example, the following section shows how to design a simple bootstrap module baptized Grid.
+Custom modules may be written in any chosen language as long as they adhere to the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces). As an example, the following section shows how to design a simple bootstrap module baptized Grid.
 
 The grid module selects points regularly distributed in a grid. To make things simpler, it will only work with integer factors. The module is written in Python.
 
@@ -144,7 +144,7 @@ The grid module takes one parameter, `grid_size`, which is the grid size. Suppos
 
 ### Input Parser
 
-The first step is writing a parser adhering to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface]:
+The first step is writing a parser adhering to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface):
 
 ``` {.bash}
 bootstrap <configuration> <output_file>
@@ -202,7 +202,7 @@ grid_bootstrap(args.output_file, grid_size, factors)
 
 ### Bootstrap Logic
 
-The previous code ensures that all the arguments are correctly parsed and strictly adheres to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface]. All that remains is writing the logic of the module. First, for each factor, the list of values in the grid is computed.
+The previous code ensures that all the arguments are correctly parsed and strictly adheres to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface). All that remains is writing the logic of the module. First, for each factor, the list of values in the grid is computed.
 
 ``` {.python}
 def grid_bootstrap(output, grid_size, factors):
