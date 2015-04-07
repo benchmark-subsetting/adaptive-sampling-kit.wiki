@@ -65,7 +65,7 @@ optional arguments:
 
 ### ASK Configuration File
 
-This section describes the ASK configuration file format. The ASK configuration file follows the [JavaScript Object Notation (JSON)](http://www.json.org/) format. The simple example of is presented below.
+This section describes the ASK configuration file format. The ASK configuration file follows the [JavaScript Object Notation (JSON)](http://www.json.org/) format. The simple example of [Chapter 2](../Chapter-2:-Installation-and-First-Use) is presented below.
 
 ``` {.js}
 {
@@ -247,9 +247,9 @@ The model subsubsection expects the executable for building a model in the `exec
 
 ### Data Exchange Format
 
-This section describes the format used by ASK modules to exchange points and their response. The format is in space separated values format. Let **n** be the number of factors declared in the of the configuration file.
+This section describes the format used by ASK modules to exchange points and their response. The format is in space separated values format. Let **n** be the number of factors declared in the [Factors section](../Chapter-3:-Experiment-Setup#ask-configuration-file) of the configuration file.
 
-Each line of the file represents a point in the space. The first **n** columns represent the factor values in the order of the . If a **n+1** column is added, it represents the response measured for this factor combination.
+Each line of the file represents a point in the space. The first **n** columns represent the factor values in the order of the [Factors section](../Chapter-3:-Experiment-Setup#ask-configuration-file). If a **n+1** column is added, it represents the response measured for this factor combination.
 
 The file below contains four points, the first five columns are the factors coordinates, and the sixth column contains the response:
 
@@ -404,7 +404,7 @@ When no parameters are specified, default values are provided. GBM works by comb
 "params": {"ntrees":1000}
 ```
 
-describes the full set of available configuration.
+[Chapter 4](../Chapter-4:-Standard-Modules) describes the full set of available configuration.
 
 #### Sampler Module
 
