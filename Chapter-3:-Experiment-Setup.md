@@ -354,11 +354,11 @@ To configure the experiment, write a [configuration file](../wiki/Chapter-3:-Exp
 
 ### Choosing and Configuring the Sampling Pipeline
 
-The next step is choosing and configuring the modules for the experiment. One module must be chosen for each step of the [experimental pipeline](../wiki/Chapter-3:-Experiment-Setup#ask-module-pipeline).
+The next step is choosing and configuring the modules for the experiment. One module must be chosen for each step of the [experimental pipeline](../wiki/Chapter-3:-Experiment-Setup#introduction-ask-module-pipeline).
 
 #### Source Module
 
-First add the that measures f. Remember, it is a simple R executable, called `source.R`.
+First add the [Source Module](../Chapter-4:-Standard-Modules#source-modules) that measures f. Remember, it is a simple R executable, called `source.R`.
 
 ``` {.js}
 "modules": {
@@ -373,7 +373,7 @@ The script does not expect any configuration parameters so `params` is left empt
 
 #### Bootstrap Module
 
-The bootstrap module selects the first batch of sampled points. ASK offers different standard bootstrap modules available in the `ask/bootstrap` directory and described in .
+The bootstrap module selects the first batch of sampled points. ASK offers different standard bootstrap modules available in the `ask/bootstrap` directory and described in [Chapter 4](../wiki/Chapter-4:-Standard-Modules#bootstrap-modules).
 
 The example uses the `bootstrap/random` module that selects random factor combinations.
 
@@ -447,7 +447,7 @@ The report module produces detailed statistics about the sampling. In this case,
 
 The `script` parameter requires a script to plot the response prediction. ASK includes default scripts to handle 1D and 2D dimensions. For higher dimensions, users must provide their own script.
 
-The `test_set` parameter is the path of a file containing a set of measures to use as a test set in .
+The `test_set` parameter is the path of a file containing a set of measures to use as a test set in [ASK's data exchange format](../wiki/Chapter-3:-Experiment-Setup#data-exchange-format).
 
 Finally, `timeseries` parameter is the path of an output file. The generic reporter module produces in this file the time series of the model accuracy. Plotting this time series is interesting to evaluate if the model converges.
 
