@@ -153,7 +153,7 @@ The configuration file’s first section, named factors, describes the factors o
 
 In the experiment, there are two factors called **x** and **y**, both of type **integer** and varying between -200 and 600, bounds included.
 
-The second section, Modules, configures the ask modules involved in this experiment. The bootstrap module samples five hundred points random points, a general boosting machine (gbm) model is built and the 2D reporter plots the result. For a full discussion of module parameters please refer to .
+The second section, Modules, configures the ask modules involved in this experiment. The bootstrap module samples five hundred points random points, a general boosting machine (gbm) model is built and the 2D reporter plots the result. For a full discussion of module parameters please refer to [Chapter 3](../Chapter-3:-Experiment-Setup).
 
 To run the experiments, type:
 
