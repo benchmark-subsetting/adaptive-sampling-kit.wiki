@@ -4,14 +4,14 @@ Writing Modules
 Introduction
 ------------
 
-The following chapter presents the and explains for ASK.
+The following chapter presents the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces] and explains [how to write custom modules][../wiki/Chapter-5:-Writing-Modules#writing-custom-modules] for ASK.
 
 Module Interfaces
 -----------------
 
 Each kind of module has a strictly defined interface. For instance, every source module expects one configuration, one input and one output file. This design makes possible to use as a source module any module implementation adhering to its interface. This section describes the interface for each kind of module.
 
-Except if noted otherwise, each time a file is used in the modules below the format must be in ASK’s .
+Except if noted otherwise, each time a file is used in the modules below the format must be in [ASK's data exchange format](../wiki/Chapter-3:-Experiment-Setup#data-exchange-format).
 
 ### Bootstrap Interface
 
@@ -61,7 +61,7 @@ A Model module builds a surrogate model for the experiment on the sampled points
 
 *Output:*
 
--   `output_file`: path of the output file. The output file format depends on the module, it may be or may not be in ASK’s . The output file contains the built model.
+-   `output_file`: path of the output file. The output file format depends on the module, it may be or may not be in [ASK's data exchange format](../wiki/Chapter-3:-Experiment-Setup#data-exchange-format). The output file contains the built model.
 
 *Interface:* `model_predict <configuration.conf> <model> <requested_file> <output_file>`
 
@@ -136,7 +136,7 @@ A Reporter module produces detailed statistics about the sampling.
 Writing Custom Modules
 ----------------------
 
-Custom modules may be written in any chosen language as long as they adhere to the . As an example, the following section shows how to design a simple bootstrap module baptized Grid.
+Custom modules may be written in any chosen language as long as they adhere to the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces]. As an example, the following section shows how to design a simple bootstrap module baptized Grid.
 
 The grid module selects points regularly distributed in a grid. To make things simpler, it will only work with integer factors. The module is written in Python.
 
@@ -144,7 +144,7 @@ The grid module takes one parameter, `grid_size`, which is the grid size. Suppos
 
 ### Input Parser
 
-The first step is writing a parser adhering to the :
+The first step is writing a parser adhering to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface]:
 
 ``` {.bash}
 bootstrap <configuration> <output_file>
@@ -202,7 +202,7 @@ grid_bootstrap(args.output_file, grid_size, factors)
 
 ### Bootstrap Logic
 
-The previous code ensures that all the arguments are correctly parsed and strictly adheres to the . All that remains is writing the logic of the module. First, for each factor, the list of values in the grid is computed.
+The previous code ensures that all the arguments are correctly parsed and strictly adheres to the [Bootstrap interface](../wiki/Chapter-5:-Writing-Modules#bootstrap-interface]. All that remains is writing the logic of the module. First, for each factor, the list of values in the grid is computed.
 
 ``` {.python}
 def grid_bootstrap(output, grid_size, factors):
@@ -212,7 +212,7 @@ def grid_bootstrap(output, grid_size, factors):
       coords.append(xrange(f["range"]["min"], f["range"]["max"] + 1, grid_size))
 ```
 
-Then, the module computes a Cartesian product of the previous values and writes the coordinates in :
+Then, the module computes a Cartesian product of the previous values and writes the coordinates in [ASK's data exchange format](../wiki/Chapter-3:-Experiment-Setup#data-exchange-format):
 
 ``` {.python}
   out = file(output, "w")
