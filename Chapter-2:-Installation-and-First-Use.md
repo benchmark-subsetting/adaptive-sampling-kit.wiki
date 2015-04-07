@@ -33,7 +33,7 @@ Before using ASK, make sure all its dependencies are satisfied:
 
 -   Libraries: python-numpy, python-scipy and python-argparse
 
--   Optionally, nosetests, which is only needed to
+-   Optionally, nosetests, which is only needed to [run the regression test suite](../Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite).
 
 In a Debian or Ubuntu system, use:
 
@@ -79,26 +79,25 @@ The ASK directory contains the following subdirectories:
 
 -   `examples/`, contains runable examples of ASK’s usage
 
--   `tests/`, contains the
+-   `tests/`, contains the [test regression suite](../Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite)
 
--   `bootstrap/`, contains the standard
+-   `bootstrap/`, contains the standard [Bootstrap modules](../Chapter-4:-Standard-Modules#Bootstrap\_Modules)
 
--   `control/`, contains the standard
+-   `control/`, contains the standard [Control modules](../Chapter-4:-Standard-Modules#control-modules)
 
--   `model/`, contains the standard
+-   `model/`, contains the standard [Model modules](../Chapter-4:-Standard-Modules#model-modules)
 
--   `reporter/`, contains the standard
+-   `reporter/`, contains the standard [Reporter modules](../Chapter-4:-Standard-Modules#reporter-modules)
 
--   `sampler/`, contains the standard
+-   `sampler/`, contains the standard [Sampler modules](../Chapter-4:-Standard-Modules#sampler-modules)
 
--   `source/`, contains the standard
+-   `source/`, contains the standard [Source modules](../Chapter-4:-Standard-Modules#source-modules)
 
--   `utils/`, contains two scripts handling time series, described in
-
+-   `utils/`, contains two scripts handling time series, described [Chapter 3](../Chapter-3:-Experiment-Setup#analyzing-the-experiment)
 First Use
 ---------
 
-Go into ASK’s directory and type `ask -h` to get a brief summary of the command-line options. explains in detail ASK’s invocation.
+Go into ASK’s directory and type `ask -h` to get a brief summary of the command-line options. [Chapter 3](../Chapter-3:-Experiment-Setup#ask-invocation) explains in detail ASK’s invocation.
 
 Now, consider the `simple` experiment from the `examples` directory.
 
