@@ -33,7 +33,7 @@ Before using ASK, make sure all its dependencies are satisfied:
 
 -   Libraries: python-numpy, python-scipy and python-argparse
 
--   Optionally, nosetests, which is only needed to [run the regression test suite](../Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite).
+-   Optionally, nosetests, which is only needed to [run the regression test suite](../wiki/Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite).
 
 In a Debian or Ubuntu system, use:
 
@@ -79,25 +79,25 @@ The ASK directory contains the following subdirectories:
 
 -   `examples/`, contains runable examples of ASK’s usage
 
--   `tests/`, contains the [test regression suite](../Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite)
+-   `tests/`, contains the [test regression suite](../wiki/Chapter-6:-Bug-Reports-and-Contributions#running-the-test-suite)
 
--   `bootstrap/`, contains the standard [Bootstrap modules](../Chapter-4:-Standard-Modules#bootstrap-modules)
+-   `bootstrap/`, contains the standard [Bootstrap modules](../wiki/Chapter-4:-Standard-Modules#bootstrap-modules)
 
--   `control/`, contains the standard [Control modules](../Chapter-4:-Standard-Modules#control-modules)
+-   `control/`, contains the standard [Control modules](../wiki/Chapter-4:-Standard-Modules#control-modules)
 
--   `model/`, contains the standard [Model modules](../Chapter-4:-Standard-Modules#model-modules)
+-   `model/`, contains the standard [Model modules](../wiki/Chapter-4:-Standard-Modules#model-modules)
 
--   `reporter/`, contains the standard [Reporter modules](../Chapter-4:-Standard-Modules#reporter-modules)
+-   `reporter/`, contains the standard [Reporter modules](../wiki/Chapter-4:-Standard-Modules#reporter-modules)
 
--   `sampler/`, contains the standard [Sampler modules](../Chapter-4:-Standard-Modules#sampler-modules)
+-   `sampler/`, contains the standard [Sampler modules](../wiki/Chapter-4:-Standard-Modules#sampler-modules)
 
--   `source/`, contains the standard [Source modules](../Chapter-4:-Standard-Modules#source-modules)
+-   `source/`, contains the standard [Source modules](../wiki/Chapter-4:-Standard-Modules#source-modules)
 
--   `utils/`, contains two scripts handling time series, described [Chapter 3](../Chapter-3:-Experiment-Setup#analyzing-the-experiment)
+-   `utils/`, contains two scripts handling time series, described [Chapter 3](../wiki/Chapter-3:-Experiment-Setup#analyzing-the-experiment)
 First Use
 ---------
 
-Go into ASK’s directory and type `ask -h` to get a brief summary of the command-line options. [Chapter 3](../Chapter-3:-Experiment-Setup#ask-invocation) explains in detail ASK’s invocation.
+Go into ASK’s directory and type `ask -h` to get a brief summary of the command-line options. [Chapter 3](../wiki/Chapter-3:-Experiment-Setup#ask-invocation) explains in detail ASK’s invocation.
 
 Now, consider the `simple` experiment from the `examples` directory.
 
@@ -153,7 +153,7 @@ The configuration file’s first section, named factors, describes the factors o
 
 In the experiment, there are two factors called **x** and **y**, both of type **integer** and varying between -200 and 600, bounds included.
 
-The second section, Modules, configures the ask modules involved in this experiment. The bootstrap module samples five hundred points random points, a general boosting machine (gbm) model is built and the 2D reporter plots the result. For a full discussion of module parameters please refer to [Chapter 3](../Chapter-3:-Experiment-Setup).
+The second section, Modules, configures the ask modules involved in this experiment. The bootstrap module samples five hundred points random points, a general boosting machine (gbm) model is built and the 2D reporter plots the result. For a full discussion of module parameters please refer to [Chapter 3](../wiki/Chapter-3:-Experiment-Setup).
 
 To run the experiments, type:
 
