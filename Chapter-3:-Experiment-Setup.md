@@ -337,7 +337,7 @@ As expected, the source module computes the response for each factor. The source
 
 ### Configuring the Factors
 
-To configure the experiment, write a . Start with the that describes the type and domain of the factors. The function f is defined on two float factors ranging from -200 to 600:
+To configure the experiment, write a [configuration file](../Chapter-3:-Experiment-Setup#ask-configuration-file). Start with the [Factors section](../Chapter-3:-Experiment-Setup#ask-configuration-file) that describes the type and domain of the factors. The function f is defined on two float factors ranging from -200 to 600:
 
 ``` {.js}
 "factors": [
@@ -354,7 +354,7 @@ To configure the experiment, write a . Start with the that describes the type an
 
 ### Choosing and Configuring the Sampling Pipeline
 
-The next step is choosing and configuring the modules for the experiment. One module must be chosen for each step of the .
+The next step is choosing and configuring the modules for the experiment. One module must be chosen for each step of the [experimental pipeline](../Chapter-3:-Experiment-Setup#ask-module-pipeline).
 
 #### Source Module
 
