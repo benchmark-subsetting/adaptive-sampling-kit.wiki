@@ -4,7 +4,7 @@ Writing Modules
 Introduction
 ------------
 
-The following chapter presents the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces] and explains [how to write custom modules][../wiki/Chapter-5:-Writing-Modules#writing-custom-modules] for ASK.
+The following chapter presents the [modules interfaces](../wiki/Chapter-5:-Writing-Modules#modules-interfaces) and explains [how to write custom modules][../wiki/Chapter-5:-Writing-Modules#writing-custom-modules) for ASK.
 
 Module Interfaces
 -----------------
