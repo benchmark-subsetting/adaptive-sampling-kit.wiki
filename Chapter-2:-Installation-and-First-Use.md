@@ -12,7 +12,7 @@ Download
 Download ASK through the Git version control system:
 
 ``` {.bash}
-$ git clone https://code.google.com/p/adaptive-sampling-kit/
+$ git clone https://github.com/benchmark-subsetting/adaptive-sampling-kit.git
 ```
 
 The previous command retrieves the current stable version of ASK. To switch to the development version type:
