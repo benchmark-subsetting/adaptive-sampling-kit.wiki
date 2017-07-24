@@ -18,7 +18,7 @@ $ git clone https://github.com/benchmark-subsetting/adaptive-sampling-kit.git
 The previous command retrieves the current stable version of ASK. To switch to the development version type:
 
 ``` {.bash}
-$ cd ask
+$ cd adaptive-sampling-kit
 $ git checkout develop
 ```
 
@@ -69,7 +69,7 @@ The configure script makes sure all previous dependencies are properly installed
 ASK installation is self-contained: it does not install system-wide files. The `ask` binary can be run directly, or added to the PATH environment variable, eg. in bash:
 
 ``` {.bash}
-cd ask/
+cd adaptive-sampling-kit/
 export PATH=$PWD:$PATH
 ```
 
@@ -102,7 +102,7 @@ Go into ASK’s directory and type `ask -h` to get a brief summary of the comman
 Now, consider the `simple` experiment from the `examples` directory.
 
 ``` {.bash}
-$ cd ask/; export PATH=$PWD:$PATH
+$ cd adaptive-sampling-kit/; export PATH=$PWD:$PATH
 $ cd examples/simple
 $ ls 
 gauss2D.data simple.conf
