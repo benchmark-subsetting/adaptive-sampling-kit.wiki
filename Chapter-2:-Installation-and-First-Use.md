@@ -19,7 +19,7 @@ The previous command retrieves the current stable version of ASK. To switch to t
 
 ``` {.bash}
 $ cd adaptive-sampling-kit
-$ git checkout develop
+$ git checkout devel
 ```
 
 Configuration
