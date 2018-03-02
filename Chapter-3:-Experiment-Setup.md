@@ -265,6 +265,7 @@ Setting Up an Experiment
 
 This section explains systematically how to setup an ASK experiment using the 2D synthetic design space that was used in :
 
+
 $$\[f(x_1,x_2) = \frac{x_1}{100}.e^{-(\frac{x_1}{100})^2-(\frac{x_2}{100})^2} \textrm{ on } [-200:600] \times [-200:600]\]$$
 
 The design space is inspired by an example from the article, *tgp: An R package for Bayesian nonstationary, semiparametric nonlinear regression and design by treed gaussian process models*, R.B. Gramacy, Journal of Statistical Software 2007. The design space has two factors x1 and x2 and the response plotted below.
